@@ -5,4 +5,4 @@
 
 Uploading key
 
-    cat ~/.ssh/id_rsa.pub | ssh vagrant@dokku.me "sudo gitreceive upload-key progrium"
+    cat ~/.ssh/id_rsa.pub | ssh -i ~/.vagrant.d/insecure_private_key vagrant@dokku.me "sudo gitreceive upload-key progrium"
