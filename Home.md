@@ -1,1 +1,1 @@
-* Recipes
+* [Recipes](https://github.com/progrium/dokku/wiki/Recipes)
