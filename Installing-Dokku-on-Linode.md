@@ -2,7 +2,11 @@
 
 * Follow these instructions: https://www.linode.com/wiki/index.php/PV-GRUB#Ubuntu_12.04_Precise
 
-* If `apt-get update` no longer works, change `/etc/apt/sources.list` to one mentioned in http://mirrors.ubuntu.com/mirrors.txt
+* If `apt-get update` no longer works:
+
+    * Verify if apt-get is trying to use ipv6 instead of ipv4 (e.g. you read something like "[Connecting to us.archive.ubuntu.com (2001:67c:1562::14)]" and apt-get would not proceed). In that case, follow these instructions: http://unix.stackexchange.com/questions/9940/convince-apt-get-not-to-use-ipv6-method
+
+    * Change `/etc/apt/sources.list` to one mentioned in http://mirrors.ubuntu.com/mirrors.txt
 
 * Run the following commands:
     ```bash
