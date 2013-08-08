@@ -1,3 +1,3 @@
-* [Recipes](Recipes)
-* [Troubleshooting](Troubleshooting)
-* [Install on Linode](Installing-Dokku-on-Linode)
+* [Recipes](wiki/Recipes)
+* [Troubleshooting](wiki/Troubleshooting)
+* [Install on Linode](wiki/Installing-Dokku-on-Linode)
