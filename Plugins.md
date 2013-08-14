@@ -9,6 +9,10 @@ Let's take a quick look at the current dokku nginx plugin that's shipped with do
     ├── install      # runs on dokku installation
     └── post-deploy  # runs after an app is deployed
 
+## Installing a plugin
+
+todo: add a command to dokku to install a plugin, given a git repository `dokku plugin:install <git url>`?
+
 ## Creating your own plugin
 
 If you create your own plugin:
