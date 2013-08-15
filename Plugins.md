@@ -23,4 +23,6 @@ If you create your own plugin:
 
 ## Community plugins
 
-todo: start a list of plugins here ;)
+* PostgreSQL : https://github.com/Kloadut/dokku-pg-plugin
+* MariaDB : https://github.com/Kloadut/dokku-md-plugin
+* ...
