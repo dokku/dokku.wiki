@@ -30,4 +30,5 @@ If you create your own plugin:
 
 * PostgreSQL : https://github.com/Kloadut/dokku-pg-plugin
 * MariaDB : https://github.com/Kloadut/dokku-md-plugin
+* Shoreman : https://github.com/statianzo/dokku-shoreman
 * ...
