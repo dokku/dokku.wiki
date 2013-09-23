@@ -32,4 +32,5 @@ If you create your own plugin:
 * MariaDB : https://github.com/Kloadut/dokku-md-plugin
 * Shoreman : https://github.com/statianzo/dokku-shoreman
 * Redis: https://github.com/luxifer/dokku-redis-plugin
+* Supervisord: https://github.com/statianzo/dokku-supervisord
 * ...
