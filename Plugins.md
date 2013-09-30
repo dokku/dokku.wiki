@@ -33,4 +33,4 @@ If you create your own plugin:
 * Shoreman : https://github.com/statianzo/dokku-shoreman
 * Redis: https://github.com/luxifer/dokku-redis-plugin
 * Supervisord: https://github.com/statianzo/dokku-supervisord
-* ...
+* Node: https://github.com/pnegahdar/dokku-node
