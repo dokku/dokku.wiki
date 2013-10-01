@@ -34,3 +34,4 @@ If you create your own plugin:
 * Redis: https://github.com/luxifer/dokku-redis-plugin
 * Supervisord: https://github.com/statianzo/dokku-supervisord
 * Node: https://github.com/pnegahdar/dokku-node
+* Circus: https://github.com/apmorton/dokku-circus
