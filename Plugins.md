@@ -35,3 +35,6 @@ If you create your own plugin:
 * Supervisord: https://github.com/statianzo/dokku-supervisord
 * Node: https://github.com/pnegahdar/dokku-node
 * Circus: https://github.com/apmorton/dokku-circus
+* PostgreSQL (single container): https://github.com/jeffutter/dokku-postgresql-plugin
+* MongoDB (single container): https://github.com/jeffutter/dokku-mongodb-plugin
+* RiakCS (single container): https://github.com/jeffutter/dokku-riakcs-plugin
