@@ -28,13 +28,20 @@ If you create your own plugin:
 
 ## Community plugins
 
-* PostgreSQL : https://github.com/Kloadut/dokku-pg-plugin
+Datastores:
+
 * MariaDB : https://github.com/Kloadut/dokku-md-plugin
-* Shoreman : https://github.com/statianzo/dokku-shoreman
-* Redis: https://github.com/luxifer/dokku-redis-plugin
-* Supervisord: https://github.com/statianzo/dokku-supervisord
-* Node: https://github.com/pnegahdar/dokku-node
-* Circus: https://github.com/apmorton/dokku-circus
-* PostgreSQL (single container): https://github.com/jeffutter/dokku-postgresql-plugin
 * MongoDB (single container): https://github.com/jeffutter/dokku-mongodb-plugin
+* PostgreSQL : https://github.com/Kloadut/dokku-pg-plugin
+* PostgreSQL (single container): https://github.com/jeffutter/dokku-postgresql-plugin
+* Redis: https://github.com/luxifer/dokku-redis-plugin
 * RiakCS (single container): https://github.com/jeffutter/dokku-riakcs-plugin
+
+Process Managers:
+* Circus: https://github.com/apmorton/dokku-circus
+* Shoreman : https://github.com/statianzo/dokku-shoreman
+* Supervisord: https://github.com/statianzo/dokku-supervisord
+
+Other:
+* Config (Environment variable handling) https://github.com/josegonzalez/dokku-config
+* Node: https://github.com/pnegahdar/dokku-node
