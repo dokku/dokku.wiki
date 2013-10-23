@@ -26,4 +26,4 @@ This is in particular useful, then you want to deploy to root domain, as
     ... deployment ...
 
     remote: -----> Application deployed:
-    remote:        http://progriumapp.com
+    remote:        http://progrium.com
