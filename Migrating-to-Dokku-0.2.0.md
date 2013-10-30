@@ -4,7 +4,7 @@ This should be summary of breaking changes between 0.1 and 0.2 version with inst
 
 PR [#270](https://github.com/progrium/dokku/pull/270).
 
-Dokku is no longer depends on [Gitrecieve](https://github.com/progrium/gitreceive) component. All existing applications have to be migrated to git plugin instead.
+Starting with Dokku 0.2.0, [Gitrecieve](https://github.com/progrium/gitreceive) is replaced by a `git`plugin.
 
 Dokku no longer uses the `git` user. Everything is done with the `dokku` user account.
 
@@ -16,6 +16,7 @@ The url must be modified using the `git remote set-url` command :
 Where `deploy` is the name of the remote.
 
 Additionally, the repositiories on the server must be migrated to work with dokku 0.2.0
+
 There is upgrade [script](https://gist.github.com/plietar/7201430), which is meant to automate this migration.
 
 ## Usage
