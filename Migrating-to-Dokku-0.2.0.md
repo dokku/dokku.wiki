@@ -2,6 +2,8 @@ This should be summary of breaking changes between 0.1 and 0.2 version with inst
 
 # Gitreceive removed
 
+PR [#270](https://github.com/progrium/dokku/pull/270).
+
 Dokku is no longer depends on [Gitrecieve](https://github.com/progrium/gitreceive) component. All existing applications have to be migrated to git plugin instead.
 
 There is upgrade [script](https://gist.github.com/plietar/7201430) prepared for migration.
