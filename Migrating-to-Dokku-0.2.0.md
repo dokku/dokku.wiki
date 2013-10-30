@@ -11,7 +11,7 @@ There is upgrade [script](https://gist.github.com/plietar/7201430) prepared for 
 ## Usage
 
 1. run the script as root
-2. `git checkout` to get the git-plugin branch
+2. `git pull` to get the latest version of dokku
 3. make install
 4. `dokku deploy:all`
 5. correct git remotes?
