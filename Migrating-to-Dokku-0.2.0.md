@@ -15,7 +15,8 @@ The url must be modified using the `git remote set-url` command :
 
 Where `deploy` is the name of the remote.
 
-There is upgrade [script](https://gist.github.com/plietar/7201430) prepared for migration.
+Additionally, the repositiories on the server must be migrated to work with dokku 0.2.0
+There is upgrade [script](https://gist.github.com/plietar/7201430), which is meant to automate this migration.
 
 ## Usage
 
