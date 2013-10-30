@@ -13,3 +13,5 @@ There is upgrade [script](https://gist.github.com/plietar/7201430) prepared for 
 3. make install
 4. `dokku deploy:all`
 5. correct git remotes?
+
+TDB.
