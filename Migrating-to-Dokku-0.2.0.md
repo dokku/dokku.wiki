@@ -7,6 +7,7 @@ PR [#270](https://github.com/progrium/dokku/pull/270).
 Dokku is no longer depends on [Gitrecieve](https://github.com/progrium/gitreceive) component. All existing applications have to be migrated to git plugin instead.
 
 Dokku no longer uses the `git` user. Everything is done with the `dokku` user account.
+
 This causes the remote url to change. Instead of pushing to `git@hostname:repo`, you should now push to `dokku@hostname:repo`.
 The url must be modified using the `git remote set-url` command :
 
