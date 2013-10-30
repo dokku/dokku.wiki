@@ -8,10 +8,10 @@ Dokku is no longer depends on [Gitrecieve](https://github.com/progrium/gitreceiv
 
 Dokku no longer uses the `git` user. Everything is done with the `dokku` user account.
 
-This causes the remote url to change. Instead of pushing to `git@hostname:repo`, you should now push to `dokku@hostname:repo`.
+This causes the remote url to change. Instead of pushing to `git@hostname:app`, you should now push to `dokku@hostname:app`.
 The url must be modified using the `git remote set-url` command :
 
-    git remote set-url deploy dokku@hostname:repo
+    git remote set-url deploy dokku@hostname:app
 
 Where `deploy` is the name of the remote.
 
