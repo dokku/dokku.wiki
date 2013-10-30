@@ -11,9 +11,9 @@ Dokku no longer uses the `git` user. Everything is done with the `dokku` user ac
 This causes the remote url to change. Instead of pushing to `git@hostname:repo`, you should now push to `dokku@hostname:repo`.
 The url must be modified using the `git remote set-url` command :
 
-    git remote set-url `deploy` dokku@hostname:repo
+    git remote set-url deploy dokku@hostname:repo
 
-Where deploy is the name of the remote.
+Where `deploy` is the name of the remote.
 
 There is upgrade [script](https://gist.github.com/plietar/7201430) prepared for migration.
 
