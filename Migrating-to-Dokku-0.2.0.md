@@ -17,3 +17,11 @@ There is upgrade [script](https://gist.github.com/plietar/7201430) prepared for 
 5. correct git remotes?
 
 TDB.
+
+# Cache directory
+
+Commit [#6350f373](https://github.com/progrium/dokku/commit/6350f373be2cef4f3bb90912099e1be6196522d1)
+
+Buildstep have to re-installed in order to support cache directory.
+
+TDB.
