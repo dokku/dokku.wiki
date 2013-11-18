@@ -1,5 +1,13 @@
 This should be summary of breaking changes between 0.1 and 0.2 version with instructions to upgrade.
 
+# software-properties-common
+
+software-properties-common is now dependency for plugins. Before running dokku install script, make sure it installed.
+
+```bash
+> sudo apt-get install software-properties-common
+```
+
 # Gitreceive removed
 
 PR [#270](https://github.com/progrium/dokku/pull/270).
