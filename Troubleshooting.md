@@ -53,7 +53,7 @@ __Symptom:__ I want to deploy my app but I am getting asked for the password of 
 
 __Solution:__
 
-You get asked for a password because your ssh secret key can't be found. This may happen if the private key corresponding to the public key you added with `gitreceive upload-key` is not located in the default location `~/.ssh/id_rsa`.
+You get asked for a password because your ssh secret key can't be found. This may happen if the private key corresponding to the public key you added with `sshcommand acl-add` is not located in the default location `~/.ssh/id_rsa`.
 
 You have to point ssh to the correct secret key for your domain name. Add the following to your `~/.ssh/config`:
 
