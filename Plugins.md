@@ -43,6 +43,5 @@ Process Managers:
 * Supervisord: https://github.com/statianzo/dokku-supervisord
 
 Other:
-* Config (Environment variable handling) https://github.com/josegonzalez/dokku-config
 * Node: https://github.com/pnegahdar/dokku-node
 * Work in progress [Chef](http://www.opscode.com/chef/) cookbooks: https://github.com/fgrehm/chef-dokku
