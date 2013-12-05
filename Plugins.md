@@ -45,4 +45,4 @@ Process Managers:
 Other:
 * Node: https://github.com/pnegahdar/dokku-node
 * user-env-compile (similar to the [heroku labs feature](https://devcenter.heroku.com/articles/labs-user-env-compile)) https://github.com/musicglue/dokku-user-env-compile
-* Work in progress [Chef](http://www.opscode.com/chef/) cookbooks: https://github.com/fgrehm/chef-dokku
+* [Chef](http://www.opscode.com/chef/) cookbooks: https://github.com/fgrehm/chef-dokku
