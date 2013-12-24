@@ -47,3 +47,4 @@ Other:
 * user-env-compile (similar to the [heroku labs feature](https://devcenter.heroku.com/articles/labs-user-env-compile)) https://github.com/musicglue/dokku-user-env-compile
 * [Chef](http://www.opscode.com/chef/) cookbooks: https://github.com/fgrehm/chef-dokku
 * Bower install: https://github.com/alexanderbeletsky/dokku-bower-install
+* Multiple Domains: https://github.com/wmluke/dokku-domains-plugin
