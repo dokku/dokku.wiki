@@ -49,3 +49,4 @@ Other:
 * [Chef](http://www.opscode.com/chef/) cookbooks: https://github.com/fgrehm/chef-dokku
 * Bower install: https://github.com/alexanderbeletsky/dokku-bower-install
 * Multiple Domains: https://github.com/wmluke/dokku-domains-plugin
+* Rebuild application: https://github.com/scottatron/dokku-rebuild
