@@ -29,24 +29,35 @@ If you create your own plugin:
 
 ## Community plugins
 
-Datastores:
+### Datastores
 
-* MariaDB : https://github.com/Kloadut/dokku-md-plugin
+* MariaDB: https://github.com/Kloadut/dokku-md-plugin
 * MongoDB (single container): https://github.com/jeffutter/dokku-mongodb-plugin
-* PostgreSQL : https://github.com/Kloadut/dokku-pg-plugin
+* PostgreSQL: https://github.com/Kloadut/dokku-pg-plugin
 * PostgreSQL (single container): https://github.com/jeffutter/dokku-postgresql-plugin
+* PostgreSQL: https://github.com/jezdez/dokku-postgres-plugin
 * Redis: https://github.com/luxifer/dokku-redis-plugin
 * RiakCS (single container): https://github.com/jeffutter/dokku-riakcs-plugin
+* MySQL: https://github.com/hughfletcher/dokku-mysql-plugin
+* Memcached: https://github.com/jezdez/dokku-memcached-plugin
+* Neo4j: https://github.com/Aomitayo/dokku-neo4j-plugin
 
-Process Managers:
+### Process Managers
+
 * Circus: https://github.com/apmorton/dokku-circus
 * Shoreman : https://github.com/statianzo/dokku-shoreman
 * Supervisord: https://github.com/statianzo/dokku-supervisord
 
-Other:
+### Other
+
 * Node: https://github.com/pnegahdar/dokku-node
 * user-env-compile (similar to the [heroku labs feature](https://devcenter.heroku.com/articles/labs-user-env-compile)) https://github.com/musicglue/dokku-user-env-compile
-* [Chef](http://www.opscode.com/chef/) cookbooks: https://github.com/fgrehm/chef-dokku
+* Chef cookbooks: https://github.com/fgrehm/chef-dokku
 * Bower install: https://github.com/alexanderbeletsky/dokku-bower-install
+* Bower/Grunt: https://github.com/thrashr888/dokku-bower-grunt-build-plugin
 * Multiple Domains: https://github.com/wmluke/dokku-domains-plugin
 * Rebuild application: https://github.com/scottatron/dokku-rebuild
+* Elasticsearch: https://github.com/robv/dokku-elasticsearch, https://bitbucket.org/foldr/dokku-elasticsearch-plugin
+* Elasticsearch: https://github.com/jezdez/dokku-elasticsearch-plugin
+* Multi-Buildpack: https://github.com/pauldub/dokku-multi-buildpack
+* Persistent Storage: https://github.com/dyson/dokku-persistent-storage
