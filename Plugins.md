@@ -47,6 +47,7 @@ If you create your own plugin:
 * Circus: https://github.com/apmorton/dokku-circus
 * Shoreman : https://github.com/statianzo/dokku-shoreman
 * Supervisord: https://github.com/statianzo/dokku-supervisord
+* Logging Supervisord: https://github.com/sehrope/dokku-logging-supervisord
 
 ### Other
 
