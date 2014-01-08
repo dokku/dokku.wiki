@@ -39,7 +39,7 @@ If you create your own plugin:
 | [PostgreSQL (single container)](https://github.com/jeffutter/dokku-postgresql-plugin)  | [jeffutter](https://github.com/jeffutter)       | ?                      | ?                  |
 | [PostgreSQL](https://github.com/jezdez/dokku-postgres-plugin)                          | [jezdez](https://github.com/jezdez)             | ?                      | ?                  |
 | [Redis](https://github.com/luxifer/dokku-redis-plugin)                                 | [luxifer](https://github.com/luxifer)           | ?                      | ?                  |
-| [RiakCS (single container)](https://github.com/jeffutter/dokku-riakcs-plugin)          | [jeffutter](https://github.com/jeffutter)       | no (p: dccee02702)     | ?                  |
+| [RiakCS (single container)](https://github.com/jeffutter/dokku-riakcs-plugin)          | [jeffutter](https://github.com/jeffutter)       | no (p: [dccee02702](https://github.com/jeffutter/dokku-riakcs-plugin/commit/dccee02702e7001851917b7814e78a99148fb709))     | ?                  |
 | [MySQL](https://github.com/hughfletcher/dokku-mysql-plugin)                            | [hughfletcher](https://github.com/hughfletcher) | ?                      | ?                  |
 | [Memcached](https://github.com/jezdez/dokku-memcached-plugin)                          | [jezdez](https://github.com/jezdez)             | ?                      | ?                  |
 | [Neo4j](https://github.com/Aomitayo/dokku-neo4j-plugin)                                | [Aomitayo](https://github.com/Aomitayo)         | ?                      | ?                  |
@@ -66,7 +66,7 @@ If you create your own plugin:
 | [Elasticsearch](https://github.com/robv/dokku-elasticsearch)                | [robv](https://github.com/robv)                           | ?                     | ?                                  |
 | [Elasticsearch](https://github.com/jezdez/dokku-elasticsearch-plugin)       | [jezdez](https://github.com/jezdez)                       | ?                     | ?                                  |
 | [Multi-Buildpack](https://github.com/pauldub/dokku-multi-buildpack)         | [pauldub](https://github.com/pauldub)                     | ?                     | ?                                  |
-| [Persistent Storage](https://github.com/dyson/dokku-persistent-storage)     | [dyson](https://github.com/dyson)                         | no (p: 98332de4b5)    | yes (p: 98332de4b5, d: c77cbf1d3a) |
+| [Persistent Storage](https://github.com/dyson/dokku-persistent-storage)     | [dyson](https://github.com/dyson)                         | no (p: [98332de4b5](https://github.com/dyson/dokku-persistent-storage/commit/98332de4b5b640610bee535f4d5260263074e18b))    | yes (p: [98332de4b5](https://github.com/dyson/dokku-persistent-storage/commit/98332de4b5b640610bee535f4d5260263074e18b), d: [c77cbf1d3a](https://github.com/progrium/dokku/commit/c77cbf1d3ae07f0eafb85082ed7edcae9e836147)) |
 | [user-env-compile](https://github.com/musicglue/dokku-user-env-compile)[1]  | [musicglue](https://github.com/musicglue)                 | ?                     | ?                                  |
 
 [1]: similar to the heroku-labs feature (see https://devcenter.heroku.com/articles/labs-user-env-compile)
