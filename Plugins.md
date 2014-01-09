@@ -29,7 +29,7 @@ If you create your own plugin:
 
 ## Community plugins
 
-<font color="red">WARNING: THESE ARE COMMUNITY PLUGINS WHICH MAY NOT HAVE BEEN TESTED BY MAIN DOKKU-DEVELOPERS</font>
+Please be aware that these are community plugins which may not have been tested by main dokku-developers.
 
 ### Datastores
 
