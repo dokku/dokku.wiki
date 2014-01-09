@@ -29,7 +29,7 @@ If you create your own plugin:
 
 ## Community plugins
 
-Please be aware that these are community plugins which may not have been tested by main dokku-developers.
+Note: The following plugins have been supplied by our community and may not have been tested by dokku maintainers.
 
 ### Datastores
 
