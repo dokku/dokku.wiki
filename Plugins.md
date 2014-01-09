@@ -29,9 +29,9 @@ If you create your own plugin:
 
 ## Community plugins
 
-### Datastores
+<font color="red">WARNING: THESE ARE COMMUNITY PLUGINS WHICH MAY NOT HAVE BEEN TESTED BY MAIN DOKKU-DEVELOPERS</font>
 
-<font color="red">WARNING: THE PLUGIN SYSTEM IS NOT STABLE (YET). THE PLUGINS ON THIS PAGE SHOULD BE HANDLED WITH CAUTION. DATA MAY BE LOST.</font>
+### Datastores
 
 | Name / Link                                                                            | GitHub-User                                     | Compatible with 0.2.x  | upstream/master    |
 | -------------------------------------------------------------------------------------- | -------------------------------------           | ---------------------- | ------------------ |
