@@ -1,3 +1,5 @@
+**<font color="red">WARNING: THE PLUGIN SYSTEM IS NOT STABLE (YET). THE PLUGINS ON THIS PAGE SHOULD BE HANDLED WITH CAUTION!</font>**
+
 Dokku uses [pluginhook] for its plugin system. In essence a plugin is a collection of scripts that will be run based on naming convention.
 
 [pluginhook]: https://github.com/progrium/pluginhook
