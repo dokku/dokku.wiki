@@ -53,7 +53,7 @@ Note: The following plugins have been supplied by our community and may not have
 | [Circus](https://github.com/apmorton/dokku-circus)                          | [apmorton](https://github.com/apmorton)   | ?                     | ?               |
 | [Shoreman ](https://github.com/statianzo/dokku-shoreman)                    | [statianzo](https://github.com/statianzo) | ?                     | ?               |
 | [Supervisord](https://github.com/statianzo/dokku-supervisord)               | [statianzo](https://github.com/statianzo) | ?                     | ?               |
-| [Logging Supervisord](https://github.com/sehrope/dokku-logging-supervisord) | [sehrope](https://github.com/sehrope)     | ?                     | ?               |
+| [Logging Supervisord](https://github.com/sehrope/dokku-logging-supervisord) | [sehrope](https://github.com/sehrope)     | no                    | yes (d: [c77cbf1d3a](https://github.com/progrium/dokku/commit/c77cbf1d3ae07f0eafb85082ed7edcae9e836147))               |
 
 ### Other
 
