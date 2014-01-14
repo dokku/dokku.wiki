@@ -35,9 +35,9 @@ Note: The following plugins have been supplied by our community and may not have
 
 | Name / Link                                                                            | GitHub-User                                     | Compatible with 0.2.x  | upstream/master    |
 | -------------------------------------------------------------------------------------- | -------------------------------------           | ---------------------- | ------------------ |
-| [MariaDB](https://github.com/Kloadut/dokku-md-plugin)                                  | [Kloadut](https://github.com/Kloadut)           | ?                      | ?                  |
+| [MariaDB](https://github.com/Kloadut/dokku-md-plugin)                                  | [Kloadut](https://github.com/Kloadut)           | Yes                      | ?                  |
 | [MongoDB (single container)](https://github.com/jeffutter/dokku-mongodb-plugin)        | [jeffutter](https://github.com/jeffutter)       | ?                      | ?                  |
-| [PostgreSQL](https://github.com/Kloadut/dokku-pg-plugin)                               | [Kloadut](https://github.com/Kloadut)           | ?                      | ?                  |
+| [PostgreSQL](https://github.com/Kloadut/dokku-pg-plugin)                               | [Kloadut](https://github.com/Kloadut)           | Yes                      | ?                  |
 | [PostgreSQL (single container)](https://github.com/jeffutter/dokku-postgresql-plugin)  | [jeffutter](https://github.com/jeffutter)       | ?                      | ?                  |
 | [PostgreSQL](https://github.com/jezdez/dokku-postgres-plugin)                          | [jezdez](https://github.com/jezdez)             | ?                      | ?                  |
 | [Redis](https://github.com/luxifer/dokku-redis-plugin)                                 | [luxifer](https://github.com/luxifer)           | ?                      | ?                  |
