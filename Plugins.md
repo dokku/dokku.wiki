@@ -75,5 +75,7 @@ Note: The following plugins have been supplied by our community and may not have
 | [SSH Hostkeys](https://github.com/cedricziel/dokku-hostkeys-plugin)[3]  | [cedricziel](https://github.com/cedricziel)                 | ?                     | yes                                  |
 
 [1]: similar to the heroku-labs feature (see https://devcenter.heroku.com/articles/labs-user-env-compile)
+
 [2]: Adds the possibility to add SSH deployment keys to receive private hosted packages
+
 [3]: Adds the ability to add custom hosts to the containers known_hosts file to be able to ssh them easily (useful with deployment keys)
