@@ -71,5 +71,9 @@ Note: The following plugins have been supplied by our community and may not have
 | [Multi-Buildpack](https://github.com/pauldub/dokku-multi-buildpack)         | [pauldub](https://github.com/pauldub)                     | ?                     | ?                                  |
 | [Persistent Storage](https://github.com/dyson/dokku-persistent-storage)     | [dyson](https://github.com/dyson)                         | no (p: [98332de4b5](https://github.com/dyson/dokku-persistent-storage/commit/98332de4b5b640610bee535f4d5260263074e18b))    | yes (p: [98332de4b5](https://github.com/dyson/dokku-persistent-storage/commit/98332de4b5b640610bee535f4d5260263074e18b), d: [c77cbf1d3a](https://github.com/progrium/dokku/commit/c77cbf1d3ae07f0eafb85082ed7edcae9e836147)) |
 | [user-env-compile](https://github.com/musicglue/dokku-user-env-compile)[1]  | [musicglue](https://github.com/musicglue)                 | ?                     | ?                                  |
+| [SSH Deployment Keys](https://github.com/cedricziel/dokku-deployment-keys)[2]  | [cedricziel](https://github.com/cedricziel)                 | ?                     | yes                                  |
+| [SSH Hostkeys](https://github.com/cedricziel/dokku-hostkeys-plugin)[3]  | [cedricziel](https://github.com/cedricziel)                 | ?                     | yes                                  |
 
 [1]: similar to the heroku-labs feature (see https://devcenter.heroku.com/articles/labs-user-env-compile)
+[2]: Adds the possibility to add SSH deployment keys to receive private hosted packages
+[3]: Adds the ability to add custom hosts to the containers known_hosts file to be able to ssh them easily (useful with deployment keys)
