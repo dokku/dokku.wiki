@@ -45,6 +45,7 @@ Note: The following plugins have been supplied by our community and may not have
 | [MySQL](https://github.com/hughfletcher/dokku-mysql-plugin)                            | [hughfletcher](https://github.com/hughfletcher) | ?                      | ?                  |
 | [Memcached](https://github.com/jezdez/dokku-memcached-plugin)                          | [jezdez](https://github.com/jezdez)             | ?                      | ?                  |
 | [Neo4j](https://github.com/Aomitayo/dokku-neo4j-plugin)                                | [Aomitayo](https://github.com/Aomitayo)         | ?                      | ?                  |
+| [RabbiMQ](https://github.com/jlachowski/dokku-rabbitmq-plugin) | [jlachowski](https://github.com/jlachowski) | ? | ? | 
 
 ### Process Managers
 
