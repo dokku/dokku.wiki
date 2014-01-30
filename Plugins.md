@@ -39,11 +39,12 @@ Note: The following plugins have been supplied by our community and may not have
 | [MongoDB (single container)](https://github.com/jeffutter/dokku-mongodb-plugin)        | [jeffutter](https://github.com/jeffutter)       | ?                      | ?                  |
 | [PostgreSQL](https://github.com/Kloadut/dokku-pg-plugin)                               | [Kloadut](https://github.com/Kloadut)           | Yes                      | ?                  |
 | [PostgreSQL (single container)](https://github.com/jeffutter/dokku-postgresql-plugin)  | [jeffutter](https://github.com/jeffutter)       | ?                      | ?                  |
-| [PostgreSQL](https://github.com/jezdez/dokku-postgres-plugin)                          | [jezdez](https://github.com/jezdez)             | ?                      | ?                  |
+| [PostgreSQL](https://github.com/jezdez/dokku-postgres-plugin)                          | [jezdez](https://github.com/jezdez)             | Yes                    | ?                  |
+| [Redis](https://github.com/jezdez/dokku-redis-plugin)                                  | [jezdez](https://github.com/jezdez)             | Yes                    | ?                  |
 | [Redis](https://github.com/luxifer/dokku-redis-plugin)                                 | [luxifer](https://github.com/luxifer)           | ?                      | ?                  |
 | [RiakCS (single container)](https://github.com/jeffutter/dokku-riakcs-plugin)          | [jeffutter](https://github.com/jeffutter)       | no (p: [dccee02702](https://github.com/jeffutter/dokku-riakcs-plugin/commit/dccee02702e7001851917b7814e78a99148fb709))     | ?                  |
 | [MySQL](https://github.com/hughfletcher/dokku-mysql-plugin)                            | [hughfletcher](https://github.com/hughfletcher) | ?                      | ?                  |
-| [Memcached](https://github.com/jezdez/dokku-memcached-plugin)                          | [jezdez](https://github.com/jezdez)             | ?                      | ?                  |
+| [Memcached](https://github.com/jezdez/dokku-memcached-plugin)                          | [jezdez](https://github.com/jezdez)             | Yes                    | ?                  |
 | [Neo4j](https://github.com/Aomitayo/dokku-neo4j-plugin)                                | [Aomitayo](https://github.com/Aomitayo)         | ?                      | ?                  |
 | [RabbiMQ](https://github.com/jlachowski/dokku-rabbitmq-plugin) | [jlachowski](https://github.com/jlachowski) | ? | ? | 
 
@@ -68,7 +69,7 @@ Note: The following plugins have been supplied by our community and may not have
 | [Custom Domains](https://github.com/krisrang/dokku-domains)                 | [krisrang](https://github.com/krisrang)                   | yes                   | yes (p: [22a7029](https://github.com/krisrang/dokku-domains/commit/22a7029c90520928931a397cf5e449abfd313803), d: [8fca220](https://github.com/progrium/dokku/commit/8fca2204edb0017796d6915ca9157c05b1238e28)) |
 | [Rebuild application](https://github.com/scottatron/dokku-rebuild)          | [scottatron](https://github.com/scottatron)               | ?                     | ?                                  |
 | [Elasticsearch](https://github.com/robv/dokku-elasticsearch)                | [robv](https://github.com/robv)                           | ?                     | ?                                  |
-| [Elasticsearch](https://github.com/jezdez/dokku-elasticsearch-plugin)       | [jezdez](https://github.com/jezdez)                       | ?                     | ?                                  |
+| [Elasticsearch](https://github.com/jezdez/dokku-elasticsearch-plugin)       | [jezdez](https://github.com/jezdez)                       | Yes                   | ?                                  |
 | [Multi-Buildpack](https://github.com/pauldub/dokku-multi-buildpack)         | [pauldub](https://github.com/pauldub)                     | ?                     | ?                                  |
 | [Persistent Storage](https://github.com/dyson/dokku-persistent-storage)     | [dyson](https://github.com/dyson)                         | no (p: [98332de4b5](https://github.com/dyson/dokku-persistent-storage/commit/98332de4b5b640610bee535f4d5260263074e18b))    | yes (p: [98332de4b5](https://github.com/dyson/dokku-persistent-storage/commit/98332de4b5b640610bee535f4d5260263074e18b), d: [c77cbf1d3a](https://github.com/progrium/dokku/commit/c77cbf1d3ae07f0eafb85082ed7edcae9e836147)) |
 | [user-env-compile](https://github.com/musicglue/dokku-user-env-compile)[1]  | [musicglue](https://github.com/musicglue)                 | ?                     | ?                                  |
