@@ -1,10 +1,43 @@
+# Install Dokku using Vagrant
+
+### Download and install Vagrant
+
+### Download Dokku (latest stable)
+
+```
+wget https://github.com/progrium/dokku/releases/tag/v0.2.1
+```
+
+### Setup SSH hosts
+
+~/.ssh/hosts
+
+```
+10.0.0.2 dokku.me
+```
+
+### Setup SSH Config
+
 ~/.ssh/config
+```
+Host dokku.me
+    Port 2222
+```
 
-    Host dokku.me
-        Port 2222
+### Create VM
 
-Uploading key
+Optional ENV arguments are `BOX_NAME`, `BOX_URI`, `DOKKU_DOMAIN`, and `DOKKU_IP`.
 
-    cat ~/.ssh/id_rsa.pub | ssh -i ~/.vagrant.d/insecure_private_key vagrant@dokku.me "sudo sshcommand acl-add dokku progrium"
+```
+vagrant up
+```
+
+### Add SSH key to Dokku
+
+```
+cat ~/.ssh/id_rsa.pub | ssh -i ~/.vagrant.d/insecure_private_key vagrant@dokku.me "sudo sshcommand acl-add dokku progrium"
+```
+
+You are now ready to deploy an app or install plugins.
 
 For a different, complete, example see https://github.com/RyanBalfanz/dokku-vagrant-example.
