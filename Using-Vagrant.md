@@ -1,6 +1,8 @@
 # Install Dokku using Vagrant
 
-### Download and install Vagrant
+### Download and install [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
+
+### Download and install [Vagrant](http://www.vagrantup.com/downloads.html)
 
 ### Download Dokku (latest stable)
 
