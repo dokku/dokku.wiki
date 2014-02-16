@@ -10,7 +10,7 @@ wget https://github.com/progrium/dokku/releases/tag/v0.2.1
 
 ### Setup SSH hosts
 
-~/.ssh/hosts
+/etc/hosts
 
 ```
 10.0.0.2 dokku.me
