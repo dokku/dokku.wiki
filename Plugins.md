@@ -31,55 +31,92 @@ If you create your own plugin:
 
 Note: The following plugins have been supplied by our community and may not have been tested by dokku maintainers.
 
+[Kloadut]: https://github.com/Kloadut
+[jeffutter]: https://github.com/jeffutter
+[jezdez]: https://github.com/jezdez
+[luxifer]: https://github.com/luxifer
+[hughfletcher]: https://github.com/hughfletcher
+[Aomitayo]: https://github.com/Aomitayo
+[jlachowski]: https://github.com/jlachowski
+[apmorton] :https://github.com/apmorton
+[statianzo]: https://github.com/statianzo
+[sehrope]: https://github.com/sehrope
+[wmluke]: https://github.com/wmluke
+[krisrang]: https://github.com/krisrang
+[scottatron]: https://github.com/scottatron
+[pauldub]: https://github.com/pauldub
+[dyson]: https://github.com/dyson
+[musicglue]: https://github.com/musicglue
+[cedricziel]: https://github.com/cedricziel
+[pnegahdar]: https://github.com/pnegahdar
+[fgrehm]: https://github.com/fgrehm
+[alexanderbeletsky]: https://github.com/alexanderbeletsky
+[thrashr888]: https://github.com/thrashr888
+[robv]: https://github.com/robv
+[]: https://github.com/
+
 ### Datastores
 
-| Name / Link                                                                            | GitHub-User                                     | Compatible with 0.2.x  | upstream/master    |
-| -------------------------------------------------------------------------------------- | -------------------------------------           | ---------------------- | ------------------ |
-| [MariaDB](https://github.com/Kloadut/dokku-md-plugin)                                  | [Kloadut](https://github.com/Kloadut)           | Yes                      | ?                  |
-| [MongoDB (single container)](https://github.com/jeffutter/dokku-mongodb-plugin)        | [jeffutter](https://github.com/jeffutter)       | ?                      | ?                  |
-| [PostgreSQL](https://github.com/Kloadut/dokku-pg-plugin)                               | [Kloadut](https://github.com/Kloadut)           | Yes                      | ?                  |
-| [PostgreSQL (single container)](https://github.com/jeffutter/dokku-postgresql-plugin)  | [jeffutter](https://github.com/jeffutter)       | ?                      | ?                  |
-| [PostgreSQL](https://github.com/jezdez/dokku-postgres-plugin)                          | [jezdez](https://github.com/jezdez)             | Yes                    | ?                  |
-| [Redis](https://github.com/jezdez/dokku-redis-plugin)                                  | [jezdez](https://github.com/jezdez)             | Yes                    | ?                  |
-| [Redis](https://github.com/luxifer/dokku-redis-plugin)                                 | [luxifer](https://github.com/luxifer)           | ?                      | ?                  |
-| [RiakCS (single container)](https://github.com/jeffutter/dokku-riakcs-plugin)          | [jeffutter](https://github.com/jeffutter)       | no (p: [dccee02702](https://github.com/jeffutter/dokku-riakcs-plugin/commit/dccee02702e7001851917b7814e78a99148fb709))     | ?                  |
-| [MySQL](https://github.com/hughfletcher/dokku-mysql-plugin)                            | [hughfletcher](https://github.com/hughfletcher) | ?                      | ?                  |
-| [Memcached](https://github.com/jezdez/dokku-memcached-plugin)                          | [jezdez](https://github.com/jezdez)             | Yes                    | ?                  |
-| [Neo4j](https://github.com/Aomitayo/dokku-neo4j-plugin)                                | [Aomitayo](https://github.com/Aomitayo)         | ?                      | ?                  |
-| [RabbiMQ](https://github.com/jlachowski/dokku-rabbitmq-plugin) | [jlachowski](https://github.com/jlachowski) | ? | ? | 
+| Plugin | Author | Last compatibility check |
+| --- | --- | --- |
+| [MariaDB](https://github.com/Kloadut/dokku-md-plugin) | [Kloadut][] | Compatible with 0.2.0 |
+| [MongoDB (single container)](https://github.com/jeffutter/dokku-mongodb-plugin) | [jeffutter][] | |
+| [PostgreSQL](https://github.com/Kloadut/dokku-pg-plugin) | [Kloadut][] | Compatible with 0.2.0 |
+| [PostgreSQL (single container)](https://github.com/jeffutter/dokku-postgresql-plugin) | [jeffutter][] | |
+| [PostgreSQL](https://github.com/jezdez/dokku-postgres-plugin) | [jezdez][] | Compatible with 0.2.0 |
+| [Redis](https://github.com/jezdez/dokku-redis-plugin) | [jezdez](https://github.com/jezdez) | Compatible with 0.2.0 |
+| [Redis](https://github.com/luxifer/dokku-redis-plugin) | [luxifer](https://github.com/luxifer) | |
+| [RiakCS (single container)](https://github.com/jeffutter/dokku-riakcs-plugin) | [jeffutter][] | Incompatible with 0.2.0 (checked at [dccee02][]) |
+| [MySQL](https://github.com/hughfletcher/dokku-mysql-plugin) | [hughfletcher][] | |
+| [Memcached](https://github.com/jezdez/dokku-memcached-plugin)  [jezdez][] | Compatible with 0.2.0 |
+| [Neo4j](https://github.com/Aomitayo/dokku-neo4j-plugin) | [Aomitayo][] | |
+| [RabbiMQ](https://github.com/jlachowski/dokku-rabbitmq-plugin) | [jlachowski][] | | 
+
+[dccee02]: https://github.com/jeffutter/dokku-riakcs-plugin/commit/dccee02702e7001851917b7814e78a99148fb709
 
 ### Process Managers
 
-| Name / Link                                                                 | GitHub-User                               | Compatible with 0.2.x | upstream/master |
-| --------------------------------------------------------------------------- | ----------------------------------------- | --------------------- | --------------- |
-| [Circus](https://github.com/apmorton/dokku-circus)                          | [apmorton](https://github.com/apmorton)   | ?                     | ?               |
-| [Shoreman ](https://github.com/statianzo/dokku-shoreman)                    | [statianzo](https://github.com/statianzo) | yes                     | ?               |
-| [Supervisord](https://github.com/statianzo/dokku-supervisord)               | [statianzo](https://github.com/statianzo) | yes                     | ?               |
-| [Logging Supervisord](https://github.com/sehrope/dokku-logging-supervisord) | [sehrope](https://github.com/sehrope)     | no                    | yes (d: [c77cbf1d3a](https://github.com/progrium/dokku/commit/c77cbf1d3ae07f0eafb85082ed7edcae9e836147))               |
+| Plugin | Author | Last compatibility check |
+| --- | --- | --- |
+| [Circus](https://github.com/apmorton/dokku-circus) | [apmorton][] | |
+| [Shoreman ](https://github.com/statianzo/dokku-shoreman) | [statianzo][] | Compatible with 0.2.0 |
+| [Supervisord](https://github.com/statianzo/dokku-supervisord) | [statianzo][] | Compatible with 0.2.0 |
+| [Logging Supervisord](https://github.com/sehrope/dokku-logging-supervisord) | [sehrope][] | Works with dokku @ [c77cbf1][] - no 0.2.0 compatibility |
 
-### Other
+[c77cbf1]: https://github.com/progrium/dokku/commit/c77cbf1d3ae07f0eafb85082ed7edcae9e836147
 
-| Name / Link                                                                 | GitHub-User                                               | Compatible with 0.2.x | upstream/master                    |
-| --------------------------------------------------------------------------- | --------------------------------------------------------- | --------------------- | ---------------                    |
-| [Node](https://github.com/pnegahdar/dokku-node)                             | [pnegahdar](https://github.com/pnegahdar)                 | ?                     | ?                                  |
-| [Chef cookbooks](https://github.com/fgrehm/chef-dokku)                      | [fgrehm](https://github.com/fgrehm)                       | ?                     | ?                                  |
-| [Bower install](https://github.com/alexanderbeletsky/dokku-bower-install)   | [alexanderbeletsky](https://github.com/alexanderbeletsky) | ?                     | ?                                  |
-| [Bower/Grunt](https://github.com/thrashr888/dokku-bower-grunt-build-plugin) | [thrashr888](https://github.com/thrashr888)               | ?                     | ?                                  |
-| [Multiple Domains](https://github.com/wmluke/dokku-domains-plugin)          | [wmluke](https://github.com/wmluke)                       | yes                     | ?                                  |
-| [Custom Domains](https://github.com/krisrang/dokku-domains)                 | [krisrang](https://github.com/krisrang)                   | yes                   | yes (p: [22a7029](https://github.com/krisrang/dokku-domains/commit/22a7029c90520928931a397cf5e449abfd313803), d: [8fca220](https://github.com/progrium/dokku/commit/8fca2204edb0017796d6915ca9157c05b1238e28)) |
-| [git rev-parse HEAD in env](https://github.com/nornagon/dokku-git-rev) | [nornagon](https://github.com/nornagon) | yes | ?
-| [Rebuild application](https://github.com/scottatron/dokku-rebuild)          | [scottatron](https://github.com/scottatron)               | ?                     | ?                                  |
-| [Elasticsearch](https://github.com/robv/dokku-elasticsearch)                | [robv](https://github.com/robv)                           | ?                     | ?                                  |
-| [Elasticsearch](https://github.com/jezdez/dokku-elasticsearch-plugin)       | [jezdez](https://github.com/jezdez)                       | Yes                   | ?                                  |
-| [Multi-Buildpack](https://github.com/pauldub/dokku-multi-buildpack)         | [pauldub](https://github.com/pauldub)                     | ?                     | ?                                  |
-| [Persistent Storage](https://github.com/dyson/dokku-persistent-storage)     | [dyson](https://github.com/dyson)                         | no (p: [98332de4b5](https://github.com/dyson/dokku-persistent-storage/commit/98332de4b5b640610bee535f4d5260263074e18b))    | yes (p: [98332de4b5](https://github.com/dyson/dokku-persistent-storage/commit/98332de4b5b640610bee535f4d5260263074e18b), d: [c77cbf1d3a](https://github.com/progrium/dokku/commit/c77cbf1d3ae07f0eafb85082ed7edcae9e836147)) |
-| [Graphite/statsd] (https://github.com/jlachowski/dokku-graphite-plugin) | [jlachowski] (https://github.com/jlachowski)| ? | ? |
-| [user-env-compile](https://github.com/musicglue/dokku-user-env-compile)[1]  | [musicglue](https://github.com/musicglue)                 | ?                     | ?                                  |
-| [SSH Deployment Keys](https://github.com/cedricziel/dokku-deployment-keys)[2]  | [cedricziel](https://github.com/cedricziel)                 | ?                     | yes                                  |
-| [SSH Hostkeys](https://github.com/cedricziel/dokku-hostkeys-plugin)[3]  | [cedricziel](https://github.com/cedricziel)                 | ?                     | yes                                  |
+## Dokku Features
 
-[1]: similar to the heroku-labs feature (see https://devcenter.heroku.com/articles/labs-user-env-compile)
+| Plugin | Author | Last compatibility check |
+| --- | --- | --- |
+| [Multiple Domains](https://github.com/wmluke/dokku-domains-plugin) | [wmluke][] | Compatible with 0.2.0 |
+| [Custom Domains](https://github.com/krisrang/dokku-domains) | [krisrang][] | [22a7029][] works with dokku @ 0.2.0, dokku @ [8fca220][] |
+| [git rev-parse HEAD in env](https://github.com/nornagon/dokku-git-rev) | [nornagon](https://github.com/nornagon) | Compatible with 0.2.0 |
+| [Rebuild application](https://github.com/scottatron/dokku-rebuild) | [scottatron][] | |
+| [Multi-Buildpack](https://github.com/pauldub/dokku-multi-buildpack) | [pauldub][] | |
+| [Persistent Storage](https://github.com/dyson/dokku-persistent-storage) | [dyson][] | [98332de][] works with dokku @ [c77cbf1][] - no 0.2.0 compatibility |
+| [user-env-compile](https://github.com/musicglue/dokku-user-env-compile)[^1]  | [musicglue][] | |
+| [SSH Deployment Keys](https://github.com/cedricziel/dokku-deployment-keys)[^2]  | [cedricziel][] | 2014-01-17: compatible with upstream/master |
+| [SSH Hostkeys](https://github.com/cedricziel/dokku-hostkeys-plugin)[^3]  | [cedricziel][] | 2014-01-17: compatible with upstream/master |
 
-[2]: Adds the possibility to add SSH deployment keys to receive private hosted packages
+[8fca220]: https://github.com/progrium/dokku/commit/8fca2204edb0017796d6915ca9157c05b1238e28
+[22a7029]: https://github.com/krisrang/dokku-domains/commit/22a7029c90520928931a397cf5e449abfd313803
+[98332de]: https://github.com/dyson/dokku-persistent-storage/commit/98332de4b5b640610bee535f4d5260263074e18b
 
-[3]: Adds the ability to add custom hosts to the containers known_hosts file to be able to ssh them easily (useful with deployment keys)
+[^1]: similar to the heroku-labs feature (see https://devcenter.heroku.com/articles/labs-user-env-compile)
+
+[^2]: Adds the possibility to add SSH deployment keys to receive private hosted packages
+
+[^3]: Adds the ability to add custom hosts to the containers known_hosts file to be able to ssh them easily (useful with deployment keys)
+
+### Other Add-ons
+
+| Plugin | Author | Last compatibility check |
+| --- | --- | --- |
+| [Node](https://github.com/pnegahdar/dokku-node) | [pnegahdar](https://github.com/pnegahdar) | |
+| [Chef cookbooks](https://github.com/fgrehm/chef-dokku) | [fgrehm][] | |
+| [Bower install](https://github.com/alexanderbeletsky/dokku-bower-install) | [alexanderbeletsky][] | |
+| [Bower/Grunt](https://github.com/thrashr888/dokku-bower-grunt-build-plugin) | [thrashr888][] | |
+| [Elasticsearch](https://github.com/robv/dokku-elasticsearch) | [robv][] | |
+| [Elasticsearch](https://github.com/jezdez/dokku-elasticsearch-plugin) | [jezdez][] | Compatible with 0.2.0 |
+| [Graphite/statsd] (https://github.com/jlachowski/dokku-graphite-plugin) | [jlachowski][] | |
