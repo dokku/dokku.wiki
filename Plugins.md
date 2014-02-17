@@ -53,17 +53,19 @@ Note: The following plugins have been supplied by our community and may not have
 [alexanderbeletsky]: https://github.com/alexanderbeletsky
 [thrashr888]: https://github.com/thrashr888
 [robv]: https://github.com/robv
+[rlaneve]: https://github.com/rlaneve
+[stuartpb]: https://github.com/stuartpb
 
 ### Datastores
 
-| Plugin | Author | Last compatibility check |
+| Plugin | Author | Compatibility |
 | --- | --- | --- |
 | [MariaDB](https://github.com/Kloadut/dokku-md-plugin) | [Kloadut][] | Compatible with 0.2.0 |
 | [MongoDB (single container)](https://github.com/jeffutter/dokku-mongodb-plugin) | [jeffutter][] | |
 | [PostgreSQL](https://github.com/Kloadut/dokku-pg-plugin) | [Kloadut][] | Compatible with 0.2.0 |
 | [PostgreSQL (single container)](https://github.com/jeffutter/dokku-postgresql-plugin) | [jeffutter][] | |
 | [PostgreSQL](https://github.com/jezdez/dokku-postgres-plugin) | [jezdez][] | Compatible with 0.2.0 |
-| [Redis](https://github.com/jezdez/dokku-redis-plugin) | [jezdez](https://github.com/jezdez) | Compatible with 0.2.0 |
+| [Redis](https://github.com/jezdez/dokku-redis-plugin) | [jezdez](https://github.com/jezdez) | Requires https://github.com/rlaneve/dokku-link; compatible with 0.2.0 |
 | [Redis](https://github.com/luxifer/dokku-redis-plugin) | [luxifer](https://github.com/luxifer) | |
 | [RiakCS (single container)](https://github.com/jeffutter/dokku-riakcs-plugin) | [jeffutter][] | Incompatible with 0.2.0 (checked at [dccee02][]) |
 | [MySQL](https://github.com/hughfletcher/dokku-mysql-plugin) | [hughfletcher][] | |
@@ -75,7 +77,7 @@ Note: The following plugins have been supplied by our community and may not have
 
 ### Process Managers
 
-| Plugin | Author | Last compatibility check |
+| Plugin | Author | Compatibility |
 | --- | --- | --- |
 | [Circus](https://github.com/apmorton/dokku-circus) | [apmorton][] | |
 | [Shoreman ](https://github.com/statianzo/dokku-shoreman) | [statianzo][] | Compatible with 0.2.0 |
@@ -86,10 +88,10 @@ Note: The following plugins have been supplied by our community and may not have
 
 ## Dokku Features
 
-| Plugin | Author | Last compatibility check |
+| Plugin | Author | Compatibility |
 | --- | --- | --- |
 | [Multiple Domains](https://github.com/wmluke/dokku-domains-plugin) | [wmluke][] | Compatible with 0.2.0 |
-| [Custom Domains](https://github.com/krisrang/dokku-domains) | [krisrang][] | [22a7029][] works with dokku @ 0.2.0, dokku @ [8fca220][] |
+| [Custom Domains](https://github.com/krisrang/dokku-domains) | [krisrang][] | Requires Ruby >= 1.9.3. [22a7029][] works with dokku @ 0.2.0, dokku @ [8fca220][] |
 | [git rev-parse HEAD in env](https://github.com/nornagon/dokku-git-rev) | [nornagon](https://github.com/nornagon) | Compatible with 0.2.0 |
 | [Rebuild application](https://github.com/scottatron/dokku-rebuild) | [scottatron][] | |
 | [Multi-Buildpack](https://github.com/pauldub/dokku-multi-buildpack) | [pauldub][] | |
@@ -97,6 +99,8 @@ Note: The following plugins have been supplied by our community and may not have
 | [user-env-compile](https://github.com/musicglue/dokku-user-env-compile)[^1]  | [musicglue][] | |
 | [SSH Deployment Keys](https://github.com/cedricziel/dokku-deployment-keys)[^2]  | [cedricziel][] | 2014-01-17: compatible with upstream/master |
 | [SSH Hostkeys](https://github.com/cedricziel/dokku-hostkeys-plugin)[^3]  | [cedricziel][] | 2014-01-17: compatible with upstream/master |
+| [Link Containers](https://github.com/rlaneve/dokku-link) | [rlaneve][] | Requires dokku >= [c77cbf1][] |
+| [Host Port binding](https://github.com/stuartpb/dokku-bind-port) | [stuartpb][] | Requires dokku >= [c77cbf1][] |
 
 [8fca220]: https://github.com/progrium/dokku/commit/8fca2204edb0017796d6915ca9157c05b1238e28
 [22a7029]: https://github.com/krisrang/dokku-domains/commit/22a7029c90520928931a397cf5e449abfd313803
@@ -110,7 +114,7 @@ Note: The following plugins have been supplied by our community and may not have
 
 ### Other Add-ons
 
-| Plugin | Author | Last compatibility check |
+| Plugin | Author | Compatibility |
 | --- | --- | --- |
 | [Node](https://github.com/pnegahdar/dokku-node) | [pnegahdar](https://github.com/pnegahdar) | |
 | [Chef cookbooks](https://github.com/fgrehm/chef-dokku) | [fgrehm][] | |
