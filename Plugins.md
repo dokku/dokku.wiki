@@ -86,7 +86,7 @@ Note: The following plugins have been supplied by our community and may not have
 
 [c77cbf1]: https://github.com/progrium/dokku/commit/c77cbf1d3ae07f0eafb85082ed7edcae9e836147
 
-## Dokku Features
+### Dokku Features
 
 | Plugin | Author | Compatibility |
 | --- | --- | --- |
