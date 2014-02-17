@@ -28,7 +28,7 @@ Host dokku.me
 
 ### Create VM
 
-Optional ENV arguments are `BOX_NAME`, `BOX_URI`, `DOKKU_DOMAIN`, and `DOKKU_IP`.
+Optional ENV arguments are `BOX_NAME`, `BOX_URI`, `BOX_MEMORY`, `DOKKU_DOMAIN`, and `DOKKU_IP`.
 
 ```
 vagrant up
