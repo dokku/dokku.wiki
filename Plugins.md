@@ -38,7 +38,7 @@ Note: The following plugins have been supplied by our community and may not have
 [hughfletcher]: https://github.com/hughfletcher
 [Aomitayo]: https://github.com/Aomitayo
 [jlachowski]: https://github.com/jlachowski
-[apmorton] :https://github.com/apmorton
+[apmorton]: https://github.com/apmorton
 [statianzo]: https://github.com/statianzo
 [sehrope]: https://github.com/sehrope
 [wmluke]: https://github.com/wmluke
@@ -53,7 +53,6 @@ Note: The following plugins have been supplied by our community and may not have
 [alexanderbeletsky]: https://github.com/alexanderbeletsky
 [thrashr888]: https://github.com/thrashr888
 [robv]: https://github.com/robv
-[]: https://github.com/
 
 ### Datastores
 
@@ -68,7 +67,7 @@ Note: The following plugins have been supplied by our community and may not have
 | [Redis](https://github.com/luxifer/dokku-redis-plugin) | [luxifer](https://github.com/luxifer) | |
 | [RiakCS (single container)](https://github.com/jeffutter/dokku-riakcs-plugin) | [jeffutter][] | Incompatible with 0.2.0 (checked at [dccee02][]) |
 | [MySQL](https://github.com/hughfletcher/dokku-mysql-plugin) | [hughfletcher][] | |
-| [Memcached](https://github.com/jezdez/dokku-memcached-plugin)  [jezdez][] | Compatible with 0.2.0 |
+| [Memcached](https://github.com/jezdez/dokku-memcached-plugin) | [jezdez][] | Compatible with 0.2.0 |
 | [Neo4j](https://github.com/Aomitayo/dokku-neo4j-plugin) | [Aomitayo][] | |
 | [RabbiMQ](https://github.com/jlachowski/dokku-rabbitmq-plugin) | [jlachowski][] | | 
 
