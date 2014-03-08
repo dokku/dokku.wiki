@@ -124,6 +124,7 @@ Note: The following plugins have been supplied by our community and may not have
 | [Chef cookbooks](https://github.com/fgrehm/chef-dokku) | [fgrehm][] | |
 | [Bower install](https://github.com/alexanderbeletsky/dokku-bower-install) | [alexanderbeletsky][] | |
 | [Bower/Grunt](https://github.com/thrashr888/dokku-bower-grunt-build-plugin) | [thrashr888][] | |
+| [Bower/Gulp](https://github.com/gdi2290/dokku-bower-gulp-build-plugin) | [gdi2290](https://github.com/gdi2290) | |
 | [Elasticsearch](https://github.com/robv/dokku-elasticsearch) | [robv][] | |
 | [Elasticsearch](https://github.com/jezdez/dokku-elasticsearch-plugin) | [jezdez][] | Compatible with 0.2.0 |
 | [Graphite/statsd] (https://github.com/jlachowski/dokku-graphite-plugin) | [jlachowski][] | |
