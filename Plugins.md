@@ -98,7 +98,8 @@ Note: The following plugins have been supplied by our community and may not have
 | [git rev-parse HEAD in env](https://github.com/nornagon/dokku-git-rev) | [nornagon](https://github.com/nornagon) | Compatible with 0.2.0 |
 | [Rebuild application](https://github.com/scottatron/dokku-rebuild) | [scottatron][] | |
 | [Multi-Buildpack](https://github.com/pauldub/dokku-multi-buildpack) | [pauldub][] | |
-| [Persistent Storage](https://github.com/dyson/dokku-persistent-storage) | [dyson][] | [98332de][] works with dokku @ [c77cbf1][] - no 0.2.0 compatibility |
+| [Docker Options](https://github.com/dyson/dokku-docker-options) | [dyson][] | Requires dokku >= [c77cbf1][] |
+| [Persistent Storage](https://github.com/dyson/dokku-persistent-storage) | [dyson][] | Requires dokku >= [c77cbf1][] |
 | [user-env-compile](https://github.com/musicglue/dokku-user-env-compile)[^1]  | [musicglue][] | |
 | [SSH Deployment Keys](https://github.com/cedricziel/dokku-deployment-keys)[^2]  | [cedricziel][] | 2014-01-17: compatible with upstream/master |
 | [SSH Hostkeys](https://github.com/cedricziel/dokku-hostkeys-plugin)[^3]  | [cedricziel][] | 2014-01-17: compatible with upstream/master |
