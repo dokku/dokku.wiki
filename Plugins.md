@@ -55,6 +55,7 @@ Note: The following plugins have been supplied by our community and may not have
 [thrashr888]: https://github.com/thrashr888
 [robv]: https://github.com/robv
 [rlaneve]: https://github.com/rlaneve
+[cef]: https://github.com/cef
 [alex-sherwin]: https://github.com/alex-sherwin
 
 ### Datastores
@@ -131,4 +132,5 @@ Note: The following plugins have been supplied by our community and may not have
 | [Bower/Gulp](https://github.com/gdi2290/dokku-bower-gulp-build-plugin) | [gdi2290](https://github.com/gdi2290) | |
 | [Elasticsearch](https://github.com/robv/dokku-elasticsearch) | [robv][] | |
 | [Elasticsearch](https://github.com/jezdez/dokku-elasticsearch-plugin) | [jezdez][] | Compatible with 0.2.0 |
+| [HipChat Notifications](https://github.com/cef/dokku-hipchat) | [cef][] | |
 | [Graphite/statsd] (https://github.com/jlachowski/dokku-graphite-plugin) | [jlachowski][] | |
