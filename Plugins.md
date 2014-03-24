@@ -57,6 +57,7 @@ Note: The following plugins have been supplied by our community and may not have
 [rlaneve]: https://github.com/rlaneve
 [cef]: https://github.com/cef
 [alex-sherwin]: https://github.com/alex-sherwin
+[F4-Group]: https://github.com/F4-Group
 
 ### Datastores
 
@@ -134,3 +135,4 @@ Note: The following plugins have been supplied by our community and may not have
 | [Elasticsearch](https://github.com/jezdez/dokku-elasticsearch-plugin) | [jezdez][] | Compatible with 0.2.0 |
 | [HipChat Notifications](https://github.com/cef/dokku-hipchat) | [cef][] | |
 | [Graphite/statsd] (https://github.com/jlachowski/dokku-graphite-plugin) | [jlachowski][] | |
+| [APT](https://github.com/F4-Group/dokku-apt) | [F4-Group][] | |
