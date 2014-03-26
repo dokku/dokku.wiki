@@ -98,7 +98,7 @@ Note: The following plugins have been supplied by our community and may not have
 | [Multiple Domains](https://github.com/wmluke/dokku-domains-plugin) | [wmluke][] | Compatible with 0.2.0 |
 | [Custom Domains](https://github.com/krisrang/dokku-domains) | [krisrang][] | Requires Ruby >= 1.9.3. [edba02b][] works with dokku @ 0.2.0, dokku @ [8fca220][] |
 | [git rev-parse HEAD in env](https://github.com/nornagon/dokku-git-rev) | [nornagon](https://github.com/nornagon) | Compatible with 0.2.0 |
-| [Rebuild application](https://github.com/scottatron/dokku-rebuild) | [scottatron][] | |
+| [Rebuild application](https://github.com/scottatron/dokku-rebuild) | [scottatron][] | Compatible with 0.2.x |
 | [Multi-Buildpack](https://github.com/pauldub/dokku-multi-buildpack) | [pauldub][] | |
 | [Docker Options](https://github.com/dyson/dokku-docker-options) | [dyson][] | Requires dokku >= [c77cbf1][] |
 | [Persistent Storage](https://github.com/dyson/dokku-persistent-storage) | [dyson][] | Requires dokku >= [c77cbf1][] |
