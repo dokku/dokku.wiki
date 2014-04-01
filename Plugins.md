@@ -58,7 +58,7 @@ Note: The following plugins have been supplied by our community and may not have
 [cef]: https://github.com/cef
 [alex-sherwin]: https://github.com/alex-sherwin
 [F4-Group]: https://github.com/F4-Group
-[PostGIS]: https://github.com/fermuch
+[fermuch]: https://github.com/fermuch
 
 ### Datastores
 
