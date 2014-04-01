@@ -58,6 +58,7 @@ Note: The following plugins have been supplied by our community and may not have
 [cef]: https://github.com/cef
 [alex-sherwin]: https://github.com/alex-sherwin
 [F4-Group]: https://github.com/F4-Group
+[PostGIS]: https://github.com/fermuch
 
 ### Datastores
 
@@ -68,6 +69,7 @@ Note: The following plugins have been supplied by our community and may not have
 | [PostgreSQL](https://github.com/Kloadut/dokku-pg-plugin) | [Kloadut][] | Compatible with 0.2.0 |
 | [PostgreSQL (single container)](https://github.com/jeffutter/dokku-postgresql-plugin) | [jeffutter][] | |
 | [PostgreSQL](https://github.com/jezdez/dokku-postgres-plugin) | [jezdez][] | Compatible with 0.2.0 |
+| [PostGIS](https://github.com/fermuch/dokku-pg-plugin) | [fermuch][] | |
 | [Redis](https://github.com/jezdez/dokku-redis-plugin) | [jezdez][] | Requires https://github.com/rlaneve/dokku-link; compatible with 0.2.0 |
 | [Redis](https://github.com/luxifer/dokku-redis-plugin) | [luxifer][] | |
 | [RethinkDB](https://github.com/stuartpb/dokku-rethinkdb-plugin) | [stuartpb][] | 2014-02-22: targeting dokku @ [latest][217d00a]; will fail with Dokku earlier than [28de3ec][]. |
