@@ -106,7 +106,7 @@ Note: The following plugins have been supplied by our community and may not have
 | [Multi-Buildpack](https://github.com/pauldub/dokku-multi-buildpack) | [pauldub][] | |
 | [Docker Options](https://github.com/dyson/dokku-docker-options) | [dyson][] | Requires dokku >= [c77cbf1][] |
 | [Persistent Storage](https://github.com/dyson/dokku-persistent-storage) | [dyson][] | Requires dokku >= [c77cbf1][] |
-| [user-env-compile](https://github.com/musicglue/dokku-user-env-compile)[^1]  | [musicglue][] | |
+| [user-env-compile](https://github.com/motin/dokku-user-env-compile)[^1]  | [musicglue][] | Compatible with 0.2.1 |
 | [SSH Deployment Keys](https://github.com/cedricziel/dokku-deployment-keys)[^2]  | [cedricziel][] | 2014-01-17: compatible with upstream/master |
 | [SSH Hostkeys](https://github.com/cedricziel/dokku-hostkeys-plugin)[^3]  | [cedricziel][] | 2014-01-17: compatible with upstream/master |
 | [Link Containers](https://github.com/rlaneve/dokku-link) | [rlaneve][] | Requires dokku >= [c77cbf1][] |
