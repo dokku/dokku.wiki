@@ -1,3 +1,10 @@
+### Using StackScript
+
+Deploy using the following StackScript:
+* https://www.linode.com/stackscripts/view/8552
+
+### Without StackScript
+
 * Build a Ubuntu 13.04 instance
 
 * Follow these instructions: https://www.linode.com/wiki/index.php/PV-GRUB#Ubuntu_12.04_Precise
