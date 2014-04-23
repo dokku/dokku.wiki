@@ -48,6 +48,7 @@ Note: The following plugins have been supplied by our community and may not have
 [pauldub]: https://github.com/pauldub
 [dyson]: https://github.com/dyson
 [musicglue]: https://github.com/musicglue
+[motin]: https://github.com/motin
 [cedricziel]: https://github.com/cedricziel
 [pnegahdar]: https://github.com/pnegahdar
 [fgrehm]: https://github.com/fgrehm
