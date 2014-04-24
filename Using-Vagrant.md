@@ -36,6 +36,8 @@ vagrant up
 
 ### Add SSH key to Dokku
 
+Using `sshcommand acl-add <user> <ssh-key-name>`, e.g.:
+
 ```
 cat ~/.ssh/id_rsa.pub | ssh -i ~/.vagrant.d/insecure_private_key vagrant@dokku.me "sudo sshcommand acl-add dokku progrium"
 ```
