@@ -120,6 +120,7 @@ Note: The following plugins have been supplied by our community and may not have
 | [No VHOST](https://github.com/alex-sherwin/dokku-novhost) | [alex-sherwin][] | Requires dokku >= [c77cbf1][] |
 | [Docker Direct](https://github.com/heichblatt/dokku-docker-direct) | [heichblatt][] | |
 | [Ports](https://github.com/heichblatt/dokku-ports) | [heichblatt][] | |
+| [Debug](https://github.com/heichblatt/dokku-debug) | [heichblatt][] | |
 
 [8fca220]: https://github.com/progrium/dokku/commit/8fca2204edb0017796d6915ca9157c05b1238e28
 [217d00a]: https://github.com/progrium/dokku/commit/217d00a1bc47a7e24d8847617bb08a1633025fc7
