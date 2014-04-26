@@ -62,6 +62,7 @@ Note: The following plugins have been supplied by our community and may not have
 [fermuch]: https://github.com/fermuch
 [Zenedith]: https://github.com/Zenedith
 [heichblatt]: https://github.com/heichblatt
+[michaelshobbs]: https://github.com/michaelshobbs
 
 ### Datastores
 
@@ -121,6 +122,7 @@ Note: The following plugins have been supplied by our community and may not have
 | [Docker Direct](https://github.com/heichblatt/dokku-docker-direct) | [heichblatt][] | |
 | [Ports](https://github.com/heichblatt/dokku-ports) | [heichblatt][] | |
 | [Debug](https://github.com/heichblatt/dokku-debug) | [heichblatt][] | |
+| [Pre-Deploy Tasks](https://github.com/michaelshobbs/dokku-app-predeploy-tasks) | [michaelshobbs][] | |
 
 [8fca220]: https://github.com/progrium/dokku/commit/8fca2204edb0017796d6915ca9157c05b1238e28
 [217d00a]: https://github.com/progrium/dokku/commit/217d00a1bc47a7e24d8847617bb08a1633025fc7
