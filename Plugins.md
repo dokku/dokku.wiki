@@ -49,6 +49,7 @@ Note: The following plugins have been supplied by our community and may not have
 [dyson]: https://github.com/dyson
 [musicglue]: https://github.com/musicglue
 [motin]: https://github.com/motin
+[neam]: https://github.com/neam
 [cedricziel]: https://github.com/cedricziel
 [pnegahdar]: https://github.com/pnegahdar
 [fgrehm]: https://github.com/fgrehm
@@ -107,8 +108,9 @@ Note: The following plugins have been supplied by our community and may not have
 
 | Plugin | Author | Compatibility |
 | --- | --- | --- |
-| [Multiple Domains](https://github.com/wmluke/dokku-domains-plugin) | [wmluke][] | Compatible with 0.2.0 |
-| [Custom Domains](https://github.com/krisrang/dokku-domains) | [krisrang][] | Requires Ruby >= 1.9.3. [edba02b][] works with dokku @ 0.2.0, dokku @ [8fca220][] |
+| [Custom Domains](https://github.com/neam/dokku-custom-domains) | [motin][] | Compatible with 0.2.* and master |
+| [Multiple Domains](https://github.com/wmluke/dokku-domains-plugin)[^4] | [wmluke][] | Compatible with 0.2.0 . |
+| [Custom Domains](https://github.com/krisrang/dokku-domains)[^4] | [krisrang][] | Requires Ruby >= 1.9.3. [edba02b][] works with dokku @ 0.2.0, dokku @ [8fca220][] |
 | [git rev-parse HEAD in env](https://github.com/nornagon/dokku-git-rev) | [nornagon](https://github.com/nornagon) | Compatible with 0.2.0 |
 | [Rebuild application](https://github.com/scottatron/dokku-rebuild) | [scottatron][] | Compatible with 0.2.x |
 | [Multi-Buildpack](https://github.com/pauldub/dokku-multi-buildpack) | [pauldub][] | |
@@ -126,6 +128,7 @@ Note: The following plugins have been supplied by our community and may not have
 | [Ports](https://github.com/heichblatt/dokku-ports) | [heichblatt][] | |
 | [Debug](https://github.com/heichblatt/dokku-debug) | [heichblatt][] | |
 | [Pre-Deploy Tasks](https://github.com/michaelshobbs/dokku-app-predeploy-tasks) | [michaelshobbs][] | |
+| [VHOSTS Custom Configuration](https://github.com/neam/dokku-nginx-vhosts-custom-configuration) | [motin][] | Requires https://github.com/progrium/dokku/pull/579 |
 
 [8fca220]: https://github.com/progrium/dokku/commit/8fca2204edb0017796d6915ca9157c05b1238e28
 [217d00a]: https://github.com/progrium/dokku/commit/217d00a1bc47a7e24d8847617bb08a1633025fc7
@@ -138,6 +141,8 @@ Note: The following plugins have been supplied by our community and may not have
 [^2]: Adds the possibility to add SSH deployment keys to receive private hosted packages
 
 [^3]: Adds the ability to add custom hosts to the containers known_hosts file to be able to ssh them easily (useful with deployment keys)
+
+[^4]: Conflicts with [VHOSTS Custom Configuration](https://github.com/neam/dokku-nginx-vhosts-custom-configuration)
 
 ### Other Add-ons
 
