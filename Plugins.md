@@ -158,3 +158,4 @@ Note: The following plugins have been supplied by our community and may not have
 | [HipChat Notifications](https://github.com/cef/dokku-hipchat) | [cef][] | |
 | [Graphite/statsd] (https://github.com/jlachowski/dokku-graphite-plugin) | [jlachowski][] | |
 | [APT](https://github.com/F4-Group/dokku-apt) | [F4-Group][] | |
+| [User ACL](https://github.com/mlebkowski/dokku-acl) | [Maciej Łebkowski](https://github.com/mlebkowski) | |
