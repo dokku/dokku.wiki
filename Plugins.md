@@ -34,6 +34,7 @@ Note: The following plugins have been supplied by our community and may not have
 [Kloadut]: https://github.com/Kloadut
 [jeffutter]: https://github.com/jeffutter
 [jezdez]: https://github.com/jezdez
+[blag]: https://github.com/blag
 [luxifer]: https://github.com/luxifer
 [stuartpb]: https://github.com/stuartpb
 [hughfletcher]: https://github.com/hughfletcher
@@ -109,17 +110,17 @@ Note: The following plugins have been supplied by our community and may not have
 | Plugin | Author | Compatibility |
 | --- | --- | --- |
 | [Custom Domains](https://github.com/neam/dokku-custom-domains) | [motin][] | Compatible with 0.2.* and master |
-| [Multiple Domains](https://github.com/wmluke/dokku-domains-plugin)[^4] | [wmluke][] | Compatible with 0.2.0 . |
-| [Custom Domains](https://github.com/krisrang/dokku-domains)[^4] | [krisrang][] | Requires Ruby >= 1.9.3. [edba02b][] works with dokku @ 0.2.0, dokku @ [8fca220][] |
+| [Multiple Domains](https://github.com/wmluke/dokku-domains-plugin)<sup>4</sup> | [wmluke][] | Compatible with 0.2.0 . |
+| [Custom Domains](https://github.com/krisrang/dokku-domains)<sup>4</sup> | [krisrang][] | Requires Ruby >= 1.9.3. [edba02b][] works with dokku @ 0.2.0, dokku @ [8fca220][] |
 | [git rev-parse HEAD in env](https://github.com/nornagon/dokku-git-rev) | [nornagon](https://github.com/nornagon) | Compatible with 0.2.0 |
 | [Rebuild application](https://github.com/scottatron/dokku-rebuild) | [scottatron][] | Compatible with 0.2.x |
 | [Multi-Buildpack](https://github.com/pauldub/dokku-multi-buildpack) | [pauldub][] | |
 | [Docker Options](https://github.com/dyson/dokku-docker-options) | [dyson][] | Requires dokku >= [c77cbf1][] |
 | [Persistent Storage](https://github.com/dyson/dokku-persistent-storage) | [dyson][] | Requires dokku >= [c77cbf1][] |
-| [user-env-compile](https://github.com/musicglue/dokku-user-env-compile)[^1]  | [musicglue][] | Compatible with dokku master branch |
-| [user-env-compile](https://github.com/motin/dokku-user-env-compile)[^1]  | [motin][] | Compatible with 0.2.1 |
-| [SSH Deployment Keys](https://github.com/cedricziel/dokku-deployment-keys)[^2]  | [cedricziel][] | 2014-01-17: compatible with upstream/master |
-| [SSH Hostkeys](https://github.com/cedricziel/dokku-hostkeys-plugin)[^3]  | [cedricziel][] | 2014-01-17: compatible with upstream/master |
+| [user-env-compile](https://github.com/musicglue/dokku-user-env-compile)<sup>1</sup>  | [musicglue][] | Compatible with dokku master branch |
+| [user-env-compile](https://github.com/motin/dokku-user-env-compile)<sup>1</sup>  | [motin][] | Compatible with 0.2.1 |
+| [SSH Deployment Keys](https://github.com/cedricziel/dokku-deployment-keys)<sup>2</sup>  | [cedricziel][] | 2014-01-17: compatible with upstream/master |
+| [SSH Hostkeys](https://github.com/cedricziel/dokku-hostkeys-plugin)<sup>3</sup>  | [cedricziel][] | 2014-01-17: compatible with upstream/master |
 | [Link Containers](https://github.com/rlaneve/dokku-link) | [rlaneve][] | Requires dokku >= [c77cbf1][] |
 | [Host Port binding](https://github.com/stuartpb/dokku-bind-port) | [stuartpb][] | Requires dokku >= [c77cbf1][]. 2014-02-17: [a043e98][] targeting dokku @ [latest][217d00a] |
 | [Docker name](https://github.com/alex-sherwin/dokku-name) | [alex-sherwin][] | Requires dokku >= [c77cbf1][] |
@@ -136,13 +137,13 @@ Note: The following plugins have been supplied by our community and may not have
 [98332de]: https://github.com/dyson/dokku-persistent-storage/commit/98332de4b5b640610bee535f4d5260263074e18b
 [a043e98]: https://github.com/stuartpb/dokku-bind-port/commit/a043e9892f4815b6525c850131e09fd64db5c1fa
 
-[^1]: similar to the heroku-labs feature (see https://devcenter.heroku.com/articles/labs-user-env-compile)
+<sup>1</sup> Similar to the heroku-labs feature (see https://devcenter.heroku.com/articles/labs-user-env-compile)
 
-[^2]: Adds the possibility to add SSH deployment keys to receive private hosted packages
+<sup>2</sup> Adds the possibility to add SSH deployment keys to receive private hosted packages
 
-[^3]: Adds the ability to add custom hosts to the containers known_hosts file to be able to ssh them easily (useful with deployment keys)
+<sup>3</sup> Adds the ability to add custom hosts to the containers known_hosts file to be able to ssh them easily (useful with deployment keys)
 
-[^4]: Conflicts with [VHOSTS Custom Configuration](https://github.com/neam/dokku-nginx-vhosts-custom-configuration)
+<sup>4</sup> Conflicts with [VHOSTS Custom Configuration](https://github.com/neam/dokku-nginx-vhosts-custom-configuration)
 
 ### Other Add-ons
 
@@ -155,7 +156,10 @@ Note: The following plugins have been supplied by our community and may not have
 | [Bower/Gulp](https://github.com/gdi2290/dokku-bower-gulp-build-plugin) | [gdi2290](https://github.com/gdi2290) | |
 | [Elasticsearch](https://github.com/robv/dokku-elasticsearch) | [robv][] | |
 | [Elasticsearch](https://github.com/jezdez/dokku-elasticsearch-plugin) | [jezdez][] | Compatible with 0.2.0 |
+| [Elasticsearch](https://github.com/blag/dokku-elasticsearch-plugin)<sup>1</sup> | [blag][] | Compatible with 0.2.0 |
 | [HipChat Notifications](https://github.com/cef/dokku-hipchat) | [cef][] | |
 | [Graphite/statsd] (https://github.com/jlachowski/dokku-graphite-plugin) | [jlachowski][] | |
 | [APT](https://github.com/F4-Group/dokku-apt) | [F4-Group][] | |
 | [User ACL](https://github.com/mlebkowski/dokku-acl) | [Maciej Łebkowski](https://github.com/mlebkowski) | |
+
+<sup>1</sup> Forked from [jezdez/dokku-elasticsearch-plugin](https://github.com/jezdez/dokku-elasticsearch-plugin); doesn't depend on dokku-link, runs as elasticsearch user instead of root
