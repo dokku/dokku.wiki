@@ -112,7 +112,6 @@ Note: The following plugins have been supplied by our community and may not have
 | --- | --- | --- |
 | [Custom Domains](https://github.com/neam/dokku-custom-domains) | [motin][] | Compatible with 0.2.* and master |
 | [Multiple Domains](https://github.com/wmluke/dokku-domains-plugin)<sup>4</sup> | [wmluke][] | Compatible with 0.2.0 . |
-| [Custom Domains](https://github.com/krisrang/dokku-domains)<sup>4</sup> | [krisrang][] | Requires Ruby >= 1.9.3. [edba02b][] works with dokku @ 0.2.0, dokku @ [8fca220][] |
 | [git rev-parse HEAD in env](https://github.com/nornagon/dokku-git-rev) | [nornagon](https://github.com/nornagon) | Compatible with 0.2.0 |
 | [Rebuild application](https://github.com/scottatron/dokku-rebuild) | [scottatron][] | Compatible with 0.2.x |
 | [Multi-Buildpack](https://github.com/pauldub/dokku-multi-buildpack) | [pauldub][] | |
@@ -135,7 +134,6 @@ Note: The following plugins have been supplied by our community and may not have
 
 [8fca220]: https://github.com/progrium/dokku/commit/8fca2204edb0017796d6915ca9157c05b1238e28
 [217d00a]: https://github.com/progrium/dokku/commit/217d00a1bc47a7e24d8847617bb08a1633025fc7
-[22a7029]: https://github.com/krisrang/dokku-domains/commit/22a7029c90520928931a397cf5e449abfd313803
 [98332de]: https://github.com/dyson/dokku-persistent-storage/commit/98332de4b5b640610bee535f4d5260263074e18b
 [a043e98]: https://github.com/stuartpb/dokku-bind-port/commit/a043e9892f4815b6525c850131e09fd64db5c1fa
 
