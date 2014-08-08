@@ -67,6 +67,7 @@ Note: The following plugins have been supplied by our community and may not have
 [michaelshobbs]: https://github.com/michaelshobbs
 [iskandar]: https://github.com/iskandar
 [mikexstudios]: https://github.com/mikexstudios
+[cameron-martin]: https://github.com/cameron-martin
 
 ### Datastores
 
