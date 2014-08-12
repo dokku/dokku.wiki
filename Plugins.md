@@ -153,6 +153,7 @@ Note: The following plugins have been supplied by our community and may not have
 | Plugin | Author | Compatibility |
 | --- | --- | --- |
 | [Node](https://github.com/pnegahdar/dokku-node) | [pnegahdar](https://github.com/pnegahdar) | |
+| [Node](https://github.com/ademuk/dokku-nodejs) | [ademuk](https://github.com/ademuk) | |
 | [Chef cookbooks](https://github.com/fgrehm/chef-dokku) | [fgrehm][] | |
 | [Bower install](https://github.com/alexanderbeletsky/dokku-bower-install) | [alexanderbeletsky][] | |
 | [Bower/Grunt](https://github.com/thrashr888/dokku-bower-grunt-build-plugin) | [thrashr888][] | |
