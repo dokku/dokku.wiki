@@ -68,6 +68,7 @@ Note: The following plugins have been supplied by our community and may not have
 [iskandar]: https://github.com/iskandar
 [mikexstudios]: https://github.com/mikexstudios
 [cameron-martin]: https://github.com/cameron-martin
+[matto1990]: https://github.com/matto1990
 
 ### Datastores
 
@@ -134,6 +135,7 @@ Note: The following plugins have been supplied by our community and may not have
 | [VHOSTS Custom Configuration](https://github.com/neam/dokku-nginx-vhosts-custom-configuration) | [motin][] | Requires https://github.com/progrium/dokku/pull/579 |
 | [Multiple domains and per-app custom nginx.conf](https://github.com/mikexstudios/dokku-nginx-alt) | [mikexstudios][] | Works with v0.2.3 |
 | [Supply env vars to buildpacks](https://github.com/cameron-martin/dokku-build-env)| [cameron-martin][] | Works with v0.2.3 |
+| [HTTP Auth Secure Apps](https://github.com/matto1990/dokku-secure-apps) | [matto1990][] | Works with v0.2.3 |
 
 [8fca220]: https://github.com/progrium/dokku/commit/8fca2204edb0017796d6915ca9157c05b1238e28
 [217d00a]: https://github.com/progrium/dokku/commit/217d00a1bc47a7e24d8847617bb08a1633025fc7
