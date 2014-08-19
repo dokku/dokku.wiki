@@ -7,7 +7,7 @@
 ### Download Dokku (latest stable)
 
 ```
-wget https://github.com/progrium/dokku/archive/v0.2.3.zip
+wget https://github.com/progrium/dokku/archive/master.zip
 ```
 
 ### Setup SSH hosts
