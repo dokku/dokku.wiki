@@ -69,16 +69,19 @@ Note: The following plugins have been supplied by our community and may not have
 [mikexstudios]: https://github.com/mikexstudios
 [cameron-martin]: https://github.com/cameron-martin
 [matto1990]: https://github.com/matto1990
+[ohardy]: https://github.com/ohardy
 
 ### Datastores
 
 | Plugin | Author | Compatibility |
 | --- | --- | --- |
 | [MariaDB](https://github.com/Kloadut/dokku-md-plugin) | [Kloadut][] | Compatible with 0.2.0 |
+| [MariaDB] (single container) (https://github.com/ohardy/dokku-mariadb) | [ohardy][] | Compatible with 0.2.0 |
 | [MongoDB (single container)](https://github.com/jeffutter/dokku-mongodb-plugin) | [jeffutter][] | |
 | [PostgreSQL](https://github.com/Kloadut/dokku-pg-plugin) | [Kloadut][] | Compatible with 0.2.0 |
 | [PostgreSQL (single container)](https://github.com/jeffutter/dokku-postgresql-plugin) | [jeffutter][] | This plugin creates a single postgresql container that all your apps can use. Thus only one instance of postgresql running (good for servers without a ton of memory). |
 | [PostgreSQL](https://github.com/jezdez/dokku-postgres-plugin) | [jezdez][] | Compatible with 0.2.0 |
+| [PostgreSQL] (single container) (https://github.com/ohardy/dokku-psql) | [ohardy][] | Compatible with 0.2.0 |
 | [PostGIS](https://github.com/fermuch/dokku-pg-plugin) | [fermuch][] | |
 | [Redis](https://github.com/jezdez/dokku-redis-plugin) | [jezdez][] | Requires https://github.com/rlaneve/dokku-link; compatible with 0.2.0 |
 | [Redis](https://github.com/luxifer/dokku-redis-plugin) | [luxifer][] | |
