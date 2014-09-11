@@ -75,6 +75,7 @@ Note: The following plugins have been supplied by our community and may not have
 
 | Plugin | Author | Compatibility |
 | --- | --- | --- |
+| [CouchDB](https://github.com/racehub/dokku-couchdb-plugin) | [sritchie][] | Compatible with 0.2.0 |
 | [MariaDB](https://github.com/Kloadut/dokku-md-plugin) | [Kloadut][] | Compatible with 0.2.0 |
 | [MariaDB (single container)](https://github.com/ohardy/dokku-mariadb) | [ohardy][] | Compatible with 0.2.0 |
 | [MongoDB (single container)](https://github.com/jeffutter/dokku-mongodb-plugin) | [jeffutter][] | |
