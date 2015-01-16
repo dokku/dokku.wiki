@@ -43,3 +43,7 @@ From the beginning, Dokku had been optimized for getting started quickly. Near i
 So almost all of the above areas can be improved, but at a high-level, here are some of the fundamental, foundational changes I have in mind for Dokku.
 
 TODO (no i already know, I just have to write it!)
+
+#### Plugin Installation
+
+Are you a new user? Need to deploy an app with mysql? Tough luck picking a good plugin. We have no real plugin standards, and there aren't any ways for developers to automatically test their plugins against the latest version of dokku.
