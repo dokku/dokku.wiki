@@ -82,13 +82,17 @@ Another major modernization that has to happen is Dokku's use of Bash. Even thou
 
 Although many have been either excited or annoyed to write new functionality for Dokku in Bash, ultimately it should be encouraged to do as little as possible by wrapping proven tools and components, or even building new components that aren't Bash and can be used elsewhere. But for the Bash that does need to be written to glue it all together and maintain the accessibility of today's Dokku, we should be writing much better Bash.
 
-#### Configuration
+#### Configuration / User Data
+
+TODO
+
+#### Add-ons
 
 TODO
 
 ### New Components
 
-Since Dokku was released, not only has tooling in the Docker ecosystem improved, but tooling around the exact workflows and processes Dokku provides has improved. We should be taking advantage of these to simplify our core codebase and to increase our capabilities. Some of these have been developed, some are in the process of being finished. Here are some example:
+Since Dokku was released, not only has tooling in the Docker ecosystem improved, but tooling around the exact workflows and processes Dokku provides has improved. We should be taking advantage of these to simplify our core codebase and to increase our capabilities. Some of these have been developed, some are in the process of being finished. Here are some examples:
 
 #### Buildstep to become Buildkit
 
