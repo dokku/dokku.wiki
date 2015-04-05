@@ -100,7 +100,7 @@ Buildstep has become very popular outside of Dokku, but it's also dated in terms
 
 As a first step for adoption, a PR was opened against Buildstep to use Herokuish, allowing even pre-refactored Dokku to take advantage of and start to validate Herokuish. Deis also plans to adopt Herokuish or a component based on Herokuish as it was developed under their sponsorship. 
 
-Deis also supports something that Dokku still doesn't support that many would love: native Docker build support. And in fact, in working with clients we've learned that many people have lots of variations on how they want to do their build process. On top of this, best practices in the Docker world has been to avoid the Heroku buildpack stack altogether and focus on optimized Docker images.
+In working with clients we've learned that many people have lots of variations on how they want to do their build process. On top of this, best practices in the Docker world has been to avoid the Heroku buildpack stack altogether and focus on optimized Docker images. Dokku supports native Dockerfile builds, but Buildkit would allow this code to be dropped from Dokku. Buildkit would also support "runtime images", a new more efficient and Docker native alternative to buildpacks.
 
 Buildstep wrapping Herokuish turns Buildstep into just a light shim for those previously using Buildstep.  Buildstep also maintains a fair amount of attention (and use in non-Dokku production systems!). This combined with demand for a more encompassing solution, we think it would be a good project to turn into a more powerful build orchestration container, slightly renamed, called Buildkit. 
 
