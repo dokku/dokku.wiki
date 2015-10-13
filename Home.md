@@ -1,3 +1,3 @@
 Welcome to Dokku!
 
-[See docs](http://progrium.viewdocs.io/dokku/index)
+[See docs](http://progrium.viewdocs.io/dokku/)
