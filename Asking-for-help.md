@@ -1,10 +1,11 @@
 Invariably, users will ask for help/support in our issue tracker. We've nominally decided that this is the correct place to do so. The following is a template to show users when they are asking for help but have not included all the information necessary:
 
 ---
+
 ```
 When reporting issues, the dokku team will need more information to help debug problems. If possible please follow the following template:
 
-\```
+```
 Description of problem:
 
 
@@ -41,5 +42,5 @@ Expected Results:
 
 
 Additional info:
-\```
+```
 ```
