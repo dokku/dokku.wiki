@@ -1,5 +1,12 @@
-Invariably, users will ask for help/support in our issue tracker. We've nominally decided that this is the correct place to do so. The following is a template to show users when they are asking for help but have not included all the information necessary:
+Note that it is our policy to close issues that:
 
+- Cannot be replicated.
+- Are issues caused by some non-standard configuration we cannot work around/support.
+- Have not been responded to with more information in 2-4 weeks.
+
+Keep in mind that while we will always work with our users to debug issues where possible, dokku is an open-source project with no official funding involved, and thus we may not always be able to help our users fully/as soon as they need help. That said, hopefully we can help with any and all issues, and at the same time improve the dokku experience both for existing and future users, as well as developers and maintainers.
+
+Invariably, users will ask for help/support in our issue tracker. We've nominally decided that this one of the correct places to do so (the other being our [irc](https://webchat.freenode.net/?channels=dokku) channel). The following is a template to show users when they are asking for help but have not included all the information necessary. Please copy-paste this into issues and then label the issue as `needs more info`.
 ---
 
 ```
