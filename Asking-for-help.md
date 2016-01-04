@@ -26,6 +26,7 @@ When reporting issues, the dokku team will need more information to help debug p
     - `dokku version`:
     - `dokku plugin`:
     - `docker inspect CONTAINER_ID` (if applicable):
+      (BEWARE: `docker inspect` will print environment variables for some commands, be sure you're not exposing any sensitive information when posting issues. You may replace these with XXXXXXX):
     - `cat /home/dokku/<app>/nginx.conf` (if applicable):
     - If a deploy is failing:
       - the type of application being deployed (node, php, python, ruby, etc.)
