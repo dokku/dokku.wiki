@@ -2,7 +2,7 @@ Note that it is our policy to close issues that:
 
 - Cannot be replicated.
 - Are issues caused by some non-standard configuration we cannot work around/support.
-- Have not been responded to with more information in 2-4 weeks.
+- Have not been responded to with more information in 1-3 weeks.
 
 Keep in mind that while we will always work with our users to debug issues where possible, dokku is an open-source project with no official funding involved, and thus we may not always be able to help our users fully/as soon as they need help. That said, hopefully we can help with any and all issues, and at the same time improve the dokku experience both for existing and future users, as well as developers and maintainers.
 
